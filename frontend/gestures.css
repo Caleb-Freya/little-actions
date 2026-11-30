@@ -1,0 +1,180 @@
+/* Little Actions — 聊天小动作与枕头大赛前端样式（零外部图片依赖） */
+.la-record {
+  display: block !important;
+  align-self: center;
+  max-width: 82%;
+  margin: 6px auto !important;
+  text-align: center;
+  font-size: 12px;
+  color: #8f7e6d;
+  letter-spacing: .3px;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+.la-menu {
+  position: fixed;
+  z-index: 60;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 288px;
+  gap: 2px;
+  padding: 6px;
+  border-radius: 16px;
+  background: rgba(255, 250, 244, .97);
+  box-shadow: 0 6px 22px rgba(90, 62, 48, .16), 0 1px 3px rgba(90, 62, 48, .08);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  animation: la-menu-in .16s ease-out;
+}
+.la-menu[hidden] { display: none; }
+.la-menu-head {
+  width: 100%;
+  font-size: 11px;
+  color: #8a745c;
+  padding: 3px 8px 6px;
+  border-bottom: 1px dashed #e2cfb6;
+  margin-bottom: 4px;
+  text-align: center;
+}
+.la-menu button {
+  border: 0;
+  background: none;
+  padding: 7px 9px;
+  border-radius: 11px;
+  font: 500 12.5px/1 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  color: #6b4e3b;
+  letter-spacing: .3px;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.la-menu button:hover, .la-menu button:active { background: rgba(214, 160, 148, .2); }
+
+.la-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0 6px 0 0;
+  border: 0;
+  background: rgba(226, 125, 134, .12);
+  color: #a0585f;
+  padding: 3px 8px;
+  border-radius: 999px;
+  vertical-align: middle;
+  font: 500 11px/1.3 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  cursor: pointer;
+}
+.la-badge[hidden] { display: none; }
+.la-badge::before { content: "❤️"; font-size: 11px; }
+.la-badge.la-holding::before { animation: la-beat 1.6s ease-in-out infinite; }
+
+.la-ghost {
+  position: fixed;
+  z-index: 55;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+.la-ghost-show { animation: la-ghost 2.4s ease forwards; box-shadow: 0 3px 10px rgba(90, 62, 48, .2); }
+.la-ghost img { width: 100%; height: 100%; object-fit: cover; }
+
+.la-fly {
+  position: fixed !important;
+  z-index: 58;
+  margin: 0 !important;
+  pointer-events: none;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(90, 62, 48, .22);
+}
+.la-fly img { width: 100%; height: 100%; object-fit: cover; }
+
+.la-float-heart {
+  position: fixed;
+  z-index: 59;
+  font-size: 20px;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  animation: la-heart-up 1.15s ease-out forwards;
+}
+.la-bouquet {
+  position: fixed;
+  z-index: 57;
+  font-size: 48px;
+  line-height: 1;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 6px rgba(90, 62, 48, .18));
+  animation: la-bouquet 3.2s cubic-bezier(.3, .7, .2, 1) forwards;
+}
+
+.la-pop { animation: la-nudge .42s ease-out; }
+.la-poke { animation: la-poke .5s cubic-bezier(.3, 1.6, .5, 1); }
+.la-tug-l { animation: la-tug-l .9s ease-in-out; transform-origin: 50% 0; }
+.la-tug-r { animation: la-tug-r .9s ease-in-out; transform-origin: 50% 0; }
+.la-pat-squish { animation: la-pat-squish .65s ease-in-out; transform-origin: 50% 100%; }
+.la-happy-hop { animation: la-happy-hop .55s ease-out; }
+
+.la-emoji { position: fixed; z-index: 61; font-size: 26px; line-height: 1; pointer-events: none; transform: translate(-50%, -50%); }
+.la-boom { font-size: 44px; animation: la-boom .6s ease-out forwards; }
+.la-puff { font-size: 22px; animation: la-puff .9s ease-out forwards; }
+.la-splat { font-size: 30px; animation: la-splat 3.2s ease-out forwards; }
+.la-pat-hand { font-size: 28px; animation: la-pat-hand .88s ease-in-out forwards; }
+.la-spark { font-size: 18px; animation: la-spark 1.1s ease-out forwards; }
+.la-badge-stick { font-size: 20px; animation: la-badge-stick 4.6s ease-out forwards; }
+.la-feather { font-size: 18px; animation: la-feather 1.5s ease-out forwards; }
+
+.la-stamp-box {
+  position: fixed;
+  z-index: 62;
+  left: 50%;
+  top: 44%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 20px;
+  border-radius: 18px;
+  background: rgba(255, 250, 244, .95);
+  box-shadow: 0 8px 26px rgba(90, 62, 48, .18);
+  pointer-events: none;
+  animation: la-bouquet 2.5s ease-out forwards;
+}
+.la-stamp-hands { font-size: 28px; }
+.la-stamp-seal {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #c94a4a;
+  color: #c94a4a;
+  font: 700 18px/30px serif;
+  text-align: center;
+}
+
+@keyframes la-menu-in { from { opacity: 0; transform: translateY(-4px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes la-nudge { 22% { transform: translateY(1px) rotate(-6deg); } 55% { transform: rotate(4deg); } 82% { transform: rotate(-1deg); } }
+@keyframes la-poke { 0% { transform: scale(1); } 25% { transform: scale(.8, .86); } 60% { transform: scale(1.1); } 100% { transform: scale(1); } }
+@keyframes la-tug-l { 18% { transform: translate(-7px, 5px) rotate(-10deg); } 36% { transform: translate(-1px, 1px) rotate(-2deg); } 54% { transform: translate(-7px, 5px) rotate(-10deg); } 80% { transform: translate(1px, 0) rotate(2deg); } }
+@keyframes la-tug-r { 18% { transform: translate(7px, 5px) rotate(10deg); } 36% { transform: translate(1px, 1px) rotate(2deg); } 54% { transform: translate(7px, 5px) rotate(10deg); } 80% { transform: translate(-1px, 0) rotate(-2deg); } }
+@keyframes la-ghost { 0% { opacity: 0; } 12% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes la-beat { 0%, 100% { transform: scale(1); } 45% { transform: scale(1.18); } }
+@keyframes la-heart-up { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.4); } 25% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); } 100% { opacity: 0; transform: translate(-50%, calc(-50% - 28px)) scale(.9); } }
+@keyframes la-bouquet { 0% { opacity: 0; transform: scale(.3) rotate(-14deg); } 14% { opacity: 1; transform: scale(1.06) rotate(4deg); } 22% { transform: scale(1) rotate(0); } 80% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: translateY(-8px) scale(.94); } }
+@keyframes la-boom { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.2); } 30% { opacity: 1; transform: translate(-50%, -50%) scale(1.3); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.6); } }
+@keyframes la-puff { 0% { opacity: 0; translate: 0 0; } 25% { opacity: .95; } 100% { opacity: 0; translate: var(--dx) -6px; scale: 1.5; } }
+@keyframes la-splat { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.4); } 12% { opacity: 1; transform: translate(-50%, -50%) scale(1.15); } 80% { opacity: 1; transform: translate(-50%, -44%) scale(1); } 100% { opacity: 0; transform: translate(-50%, -26%) scale(.85); } }
+@keyframes la-pat-squish { 0%, 100% { transform: scale(1); } 30% { transform: scale(1.12, .84); } 60% { transform: scale(.96, 1.04); } }
+@keyframes la-pat-hand { 0%, 100% { opacity: 0; transform: translate(-50%, -80%); } 20%, 75% { opacity: 1; } 35%, 65% { transform: translate(-50%, -35%); } 50% { transform: translate(-50%, -55%); } }
+@keyframes la-spark { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.4); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(calc(-50% + var(--sx)), calc(-50% + var(--sy))) scale(1.1); } }
+@keyframes la-badge-stick { 0% { opacity: 0; transform: translate(-50%, -50%) scale(1.7) rotate(-18deg); } 12% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(6deg); } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -50%) scale(.7); } }
+@keyframes la-feather { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.5); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(calc(-50% + var(--fx)), calc(-50% + var(--fy))) rotate(var(--fr)); } }
+@keyframes la-happy-hop { 0%, 100% { transform: translateY(0); } 35% { transform: translateY(-9px); } 65% { transform: translateY(0); } 82% { transform: translateY(-4px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .la-poke, .la-pop, .la-tug-l, .la-tug-r, .la-bouquet, .la-float-heart, .la-badge::before { animation: none; }
+}
