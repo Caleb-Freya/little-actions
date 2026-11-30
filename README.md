@@ -9,7 +9,7 @@
 不需要 `npm install`，也不需要 `pip install`，只要机器上有 Python 3：
 
 ```bash
-git clone https://github.com/45694354xm/little-actions.git
+git clone https://github.com/Caleb-Freya/little-actions.git
 cd little-actions-oss
 python3 demo/server.py
 ```
